@@ -1,0 +1,15 @@
+<collection xmlns="http://exist.sourceforge.net/NS/exist" name="/db/data_base_hr/Xquery" owner="admin" group="dba" mode="755" created="2026-05-24T15:33:39-05:00" deduplicate-blobs="false" version="2">
+    <acl entries="0" version="1"/>
+    <resource type="BinaryResource" name="Xquery_validations.xq" owner="admin" group="dba" mode="755" created="2026-05-24T15:41:31-05:00" modified="2026-05-24T18:46:32-05:00" filename="Xquery_validations.xq" mimetype="application/xquery" blob-id="3e9ab6b401c9aca51521c9a0cb65e27f29048bcf38dfa9fb680e4cf526f53ca9">
+        <acl entries="0" version="1"/>
+    </resource>
+    <resource type="BinaryResource" name="XQuery_empleados.xq" owner="admin" group="dba" mode="755" created="2026-05-24T16:09:04-05:00" modified="2026-05-24T16:32:14-05:00" filename="XQuery_empleados.xq" mimetype="application/xquery" blob-id="fa2ad1dc3b23b5388be3c34d81dc7f349cc1a86e25e077182ea5f5936195218c">
+        <acl entries="0" version="1"/>
+    </resource>
+    <resource type="BinaryResource" name="Xquery_locations.xq" owner="admin" group="dba" mode="755" created="2026-05-24T16:48:51-05:00" modified="2026-05-24T17:14:09-05:00" filename="Xquery_locations.xq" mimetype="application/xquery" blob-id="26bffe864a5411a3daae021cfe7b20cca531bbd2f6c7f744121453d6dff2e635">
+        <acl entries="0" version="1"/>
+    </resource>
+    <resource type="BinaryResource" name="Xquery_crosstables.xq" owner="admin" group="dba" mode="755" created="2026-05-24T17:17:37-05:00" modified="2026-05-24T18:04:33-05:00" filename="Xquery_crosstables.xq" mimetype="application/xquery" blob-id="9a22efee5ac64b65162beaf03176877a2bae2761ac8b35f86efb3964cd6371da">
+        <acl entries="0" version="1"/>
+    </resource>
+</collection>

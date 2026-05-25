@@ -1,0 +1,149 @@
+<hr xmlns:xsi="http://w3.org" xsi:noNamespaceSchemaLocation="/db/data_base_hr/schema/hr.xsd">
+    <regions>
+        <region region_id="1">
+            <region_name>america</region_name>
+        </region>
+        <region region_id="2">
+            <region_name>europe</region_name>
+        </region>
+    </regions>
+    <countries>
+        <country country_id="1">
+            <country_name>colombia</country_name>
+            <region_id>1</region_id>
+        </country>
+        <country country_id="2">
+            <country_name>España</country_name>
+            <region_id>2</region_id>
+        </country>
+    </countries>
+    <locations>
+        <location location_id="1">
+            <street_address>calle 52 #72-34</street_address>
+            <postal_code>11001</postal_code>
+            <city>Bogotá</city>
+            <state_province>Cundinamarca</state_province>
+            <country_id>1</country_id>
+        </location>
+        <location location_id="2">
+            <street_address>calle Mayor 15</street_address>
+            <postal_code>28013</postal_code>
+            <city>Madrid</city>
+            <state_province>Madrid</state_province>
+            <country_id>2</country_id>
+        </location>
+        <location location_id="3">
+            <street_address>calle 24 #18c-40</street_address>
+            <postal_code>11002</postal_code>
+            <city>Cali</city>
+            <state_province>Valle</state_province>
+            <country_id>1</country_id>
+        </location>
+        <location location_id="4">
+            <street_address>Avenida Simon Bolivar # 85-26</street_address>
+            <postal_code>11003</postal_code>
+            <city>Barranquilla</city>
+            <state_province>Atlántico</state_province>
+            <country_id>1</country_id>
+        </location>
+    </locations>
+    <departments>
+        <department department_id="1">
+            <department_name>Recursos Humanos</department_name>
+            <location_id>1</location_id>
+        </department>
+        <department department_id="2">
+            <department_name>Sistemas</department_name>
+            <location_id>3</location_id>
+        </department>
+        <department department_id="3">
+            <department_name>Finanzas</department_name>
+            <location_id>4</location_id>
+        </department>
+    </departments>
+    <employees>
+        <employee employee_id="1">
+            <first_name>Juan</first_name>
+            <last_name>Pérez</last_name>
+            <email>juan.perez@unir.net</email>
+            <phone_number>123-456-7890</phone_number>
+            <hire_date>2021-01-15</hire_date>
+            <job_id>IT_PROG</job_id>
+            <salary>7000</salary>
+            <department_id>2</department_id>
+        </employee>
+        <employee employee_id="2">
+            <first_name>María</first_name>
+            <last_name>Gómez</last_name>
+            <email>maria.gomez@unir.net</email>
+            <phone_number>098-765-4321</phone_number>
+            <hire_date>2021-03-20</hire_date>
+            <job_id>FI_ACCOUNT</job_id>
+            <salary>6000</salary>
+            <department_id>3</department_id>
+        </employee>
+        <employee employee_id="3">
+            <first_name>Carlos</first_name>
+            <last_name>Rodríguez</last_name>
+            <email>carlos.rodriguez@unir.net</email>
+            <phone_number>555-1234</phone_number>
+            <hire_date>2021-06-10</hire_date>
+            <job_id>IT_PROG</job_id>
+            <salary>7500</salary>
+            <department_id>2</department_id>
+        </employee>
+        <employee employee_id="4">
+            <first_name>Laura</first_name>
+            <last_name>Martínez</last_name>
+            <email>laura.martinez@unir.net</email>
+            <phone_number>555-5678</phone_number>
+            <hire_date>2021-09-15</hire_date>
+            <job_id>HR_ACCOUNT</job_id>
+            <salary>6500</salary>
+            <department_id>1</department_id>
+        </employee>
+    </employees>
+    <jobs>
+        <job job_id="IT_PROG">
+            <job_title>Programador</job_title>
+            <min_salary>5000</min_salary>
+            <max_salary>10000</max_salary>
+        </job>
+        <job job_id="FI_ACCOUNT">
+            <job_title>Contador</job_title>
+            <min_salary>4000</min_salary>
+            <max_salary>9000</max_salary>
+        </job>
+        <job job_id="HR_ACCOUNT">
+            <job_title>Especialista en Recursos Humanos</job_title>
+            <min_salary>4500</min_salary>
+            <max_salary>8500</max_salary>
+        </job>
+    </jobs>
+    <job_history>
+        <job_history employee_id="1">
+            <start_date>2020-01-01</start_date>
+            <end_date>2020-12-31</end_date>
+            <job_id>IT_PROG</job_id>
+            <department_id>2</department_id>
+        </job_history>
+        <job_history employee_id="2">
+            <start_date>2020-02-01</start_date>
+            <end_date>2020-11-30</end_date>
+            <job_id>FI_ACCOUNT</job_id>
+            <department_id>3</department_id>
+        </job_history>
+        <job_history employee_id="3">
+            <start_date>2020-03-01</start_date>
+            <end_date>2020-10-31</end_date>
+            <job_id>IT_PROG</job_id>
+            <department_id>2</department_id>
+        </job_history>
+        <job_history employee_id="4">
+            <start_date>2020-04-01</start_date>
+            <end_date>2020-09-30</end_date>
+            <job_id>HR_ACCOUNT</job_id>
+            <department_id>1</department_id>
+        </job_history>
+    </job_history>
+</hr>
